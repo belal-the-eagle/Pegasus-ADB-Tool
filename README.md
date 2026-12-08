@@ -24,4 +24,4 @@ python main.py
 ## Requirements
 Install the dependencies list in `requirements.txt`
 ## Screen Shot
-![pegasus.png](Tool Options)
+![Tool Options](pegasus.png)
