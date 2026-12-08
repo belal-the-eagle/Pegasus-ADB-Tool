@@ -14,12 +14,8 @@ def check():
 
 def usb_screen():
     console.print("[bold cyan]Mirroring Screen USB...[/bold cyan]")
-    #os.system("./scrcpy --no-audio")
-    subprocess.Popen(
-    ["./scrcpy", "--no-audio"],
-    stdout=subprocess.DEVNULL,
-    stderr=subprocess.DEVNULL,
-)
+    os.system("./scrcpy --no-audio")
+
 def know_ip():
     result = subprocess.run(["adb","shell","ip","route"],text=True,capture_output=True)    
     print(result.stdout)
@@ -47,12 +43,7 @@ def wireless_connection():
 
 def wireless_screen():
     console.print("[bold cyan]Mirroring Screen Wireless...[/bold cyan]")
-    #os.system("./scrcpy --no-audio")
-    subprocess.Popen(
-    ["./scrcpy", "--no-audio"],
-    stdout=subprocess.DEVNULL,
-    stderr=subprocess.DEVNULL,
-)
+    os.system("./scrcpy --no-audio")
     
 def reboot_phone():
    console.print("[bold green]Sending Rebooting Command To Phone..[/bold green]")
