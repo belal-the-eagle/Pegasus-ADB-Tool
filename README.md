@@ -18,6 +18,7 @@ Pegasus-ADB-Tool is a a python tool using for android-control using ADB "Only Wo
 ```bash
 git clone https://github.com/belal-the-eagle/Pegasus-ADB-Tool.git
 cd Pegasus-ADB-Tool
+chmod +x scrcpy
 pip install -r requirements.txt
 python main.py
 ```
